@@ -1,0 +1,14 @@
+import os
+import subprocess
+import reqests
+import customtkinter as ctk
+import threading
+from tkinter import filedialog
+from ddgs import DDGS
+import webbrowser
+import time 
+import rich
+from rich.syntax import Syntax
+from rich.console import Console
+from rich.progress import track
+from rich.table import Table
