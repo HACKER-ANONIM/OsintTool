@@ -141,8 +141,7 @@ class DeepAceGUI(ctk.CTk):
         try:
             # Без прокси. С нормальным таймаутом.
             with DDGS(timeout=30) as ddgs:
-                results = list(ddgs.news(query, max_results=5))
-
+                results = list(ddgs.news(query, max_results=8))
             # Передаем данные в главный поток
             self.after(0, lambda: self._display_news_results(results))
 
